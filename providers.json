@@ -1,1 +1,96 @@
-{"graveyard":[{"last_verified":"2026-12-25","name":"SeekAI / JustWoker (relays)","notes":"Host-side down (HTTP 526 / unreachable) during a Dec 2026 audit. Example of why relays are not listed as providers.","status":"dead"},{"last_verified":"2026-12-25","name":"Inception (100M token grant)","notes":"Service wind-down announced; grant died 28 Dec 2026. Expiring grants are not a tier.","status":"dying"}],"note":"Legit providers only. No relays, no resellers, no 'free $225 credit' middlemen. last_verified = the date a human/agent actually checked the provider page, not the date this file was edited.","providers":[{"card_required":false,"free_offering":"Free tier API access to Gemini models with rate limits","last_verified":"2026-12-26","name":"Google AI Studio (Gemini API)","notes":"Permanent fallback. Rate limits change often; check the pricing page before building on a number.","status":"alive","url":"https://aistudio.google.com"},{"card_required":false,"free_offering":"Free tier with per-model rate limits, very fast inference","last_verified":"2026-12-26","name":"Groq","notes":"Permanent fallback. Model catalogue rotates.","status":"alive","url":"https://console.groq.com"},{"card_required":false,"free_offering":"Rotating set of free models behind one OpenAI-compatible API","last_verified":"2026-12-26","name":"OpenRouter (:free models)","notes":"Free models come and go; pin a fallback list, never a single :free model.","status":"alive","url":"https://openrouter.ai"},{"card_required":false,"free_offering":"Daily free neuron allowance on the Workers free plan","last_verified":"2026-12-26","name":"Cloudflare Workers AI","notes":"Permanent fallback. Allowance resets daily UTC.","status":"alive","url":"https://developers.cloudflare.com/workers-ai/"},{"card_required":false,"free_offering":"Free prototyping access to hosted models with a GitHub account","last_verified":"2026-12-26","name":"GitHub Models","notes":"Rate-limited, aimed at prototyping. Marketplace URL moved; docs URL is the stable one.","status":"alive","url":"https://docs.github.com/en/github-models"},{"card_required":false,"free_offering":"Free tier API access to open models","last_verified":"2026-12-26","name":"SambaNova Cloud","notes":"Fast inference on open-weight models.","status":"alive","url":"https://cloud.sambanova.ai"},{"card_required":true,"free_offering":"Trial/free access has historically required a card; verify before relying","last_verified":"2026-12-26","name":"Cerebras","notes":"Extremely fast. Treat the free offer as a trial, not a permanent tier.","status":"alive","url":"https://www.cerebras.ai"},{"card_required":false,"free_offering":"Small monthly free credit for routed inference","last_verified":"2026-12-26","name":"Hugging Face Inference Providers","notes":"Good for trying many models; free credit is small.","status":"alive","url":"https://huggingface.co/docs/inference-providers"}],"updated":"2026-12-26"}
+{
+  "graveyard": [
+    {
+      "last_verified": "2026-12-25",
+      "name": "SeekAI / JustWoker (relays)",
+      "notes": "Host-side down (HTTP 526 / unreachable) during a Dec 2026 audit. Example of why relays are not listed as providers.",
+      "status": "dead"
+    },
+    {
+      "last_verified": "2026-12-25",
+      "name": "Inception (100M token grant)",
+      "notes": "Service wind-down announced; grant died 28 Dec 2026. Expiring grants are not a tier.",
+      "status": "dying"
+    }
+  ],
+  "note": "Legit providers only. No relays, no resellers, no 'free $225 credit' middlemen. last_verified = the date a human/agent actually checked the provider page, not the date this file was edited.",
+  "providers": [
+    {
+      "card_required": false,
+      "free_offering": "Free tier API access to Gemini models with rate limits",
+      "last_verified": "2026-12-26",
+      "name": "Google AI Studio (Gemini API)",
+      "notes": "Permanent fallback. Rate limits change often; check the pricing page before building on a number.",
+      "status": "alive",
+      "url": "https://aistudio.google.com",
+      "expected_final_url": "https://aistudio.google.com/welcome"
+    },
+    {
+      "card_required": false,
+      "free_offering": "Free tier with per-model rate limits, very fast inference",
+      "last_verified": "2026-12-26",
+      "name": "Groq",
+      "notes": "Permanent fallback. Model catalogue rotates.",
+      "status": "alive",
+      "url": "https://console.groq.com",
+      "expected_final_url": "https://console.groq.com/home"
+    },
+    {
+      "card_required": false,
+      "free_offering": "Rotating set of free models behind one OpenAI-compatible API",
+      "last_verified": "2026-12-26",
+      "name": "OpenRouter (:free models)",
+      "notes": "Free models come and go; pin a fallback list, never a single :free model.",
+      "status": "alive",
+      "url": "https://openrouter.ai"
+    },
+    {
+      "card_required": false,
+      "free_offering": "Daily free neuron allowance on the Workers free plan",
+      "last_verified": "2026-12-26",
+      "name": "Cloudflare Workers AI",
+      "notes": "Permanent fallback. Allowance resets daily UTC.",
+      "status": "alive",
+      "url": "https://developers.cloudflare.com/workers-ai/"
+    },
+    {
+      "card_required": false,
+      "free_offering": "Free prototyping access to hosted models with a GitHub account",
+      "last_verified": "2026-12-26",
+      "name": "GitHub Models",
+      "notes": "Rate-limited, aimed at prototyping. Marketplace URL moved; docs URL is the stable one.",
+      "status": "alive",
+      "url": "https://docs.github.com/en/github-models"
+    },
+    {
+      "card_required": false,
+      "free_offering": "Free tier API access to open models",
+      "last_verified": "2026-12-26",
+      "name": "SambaNova Cloud",
+      "notes": "Fast inference on open-weight models.",
+      "status": "alive",
+      "url": "https://cloud.sambanova.ai",
+      "expected_final_url": "https://cloud.sambanova.ai/dashboard"
+    },
+    {
+      "card_required": true,
+      "free_offering": "Trial/free access has historically required a card; verify before relying",
+      "last_verified": "2026-12-26",
+      "name": "Cerebras",
+      "notes": "Extremely fast. Treat the free offer as a trial, not a permanent tier.",
+      "status": "alive",
+      "url": "https://www.cerebras.ai"
+    },
+    {
+      "card_required": false,
+      "free_offering": "Small monthly free credit for routed inference",
+      "last_verified": "2026-12-26",
+      "name": "Hugging Face Inference Providers",
+      "notes": "Good for trying many models; free credit is small.",
+      "status": "alive",
+      "url": "https://huggingface.co/docs/inference-providers",
+      "expected_final_url": "https://huggingface.co/docs/inference-providers/index"
+    }
+  ],
+  "updated": "2026-12-26"
+}

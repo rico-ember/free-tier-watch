@@ -41,14 +41,19 @@ def inspect_provider(p, today, max_age):
     age = (today - verified).days
     status, final = ping(p["url"])
     outcome = classify(status)
+    # A redirect to the recorded expected_final_url is normal (consoles
+    # bounce to /home, /welcome, ...); only an unexpected landing flags.
+    expected_final = p.get("expected_final_url", p["url"])
+    unexpected_redirect = final != expected_final
     return {"name": p["name"], "url": p["url"], "status": status,
             "final_url": final, "ok": outcome == "reachable",
             "recorded_status": p["status"], "last_verified": p["last_verified"],
             "outcome": outcome, "verification_age_days": age,
             "stale": age > max_age, "future_date": age < 0,
             "redirected": final != p["url"],
+            "unexpected_redirect": unexpected_redirect,
             "needs_review": outcome != "reachable" or age > max_age
-                            or age < 0 or final != p["url"]}
+                            or age < 0 or unexpected_redirect}
 
 
 def main(argv=None):

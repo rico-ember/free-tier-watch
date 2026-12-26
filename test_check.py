@@ -30,6 +30,18 @@ class CheckerTests(unittest.TestCase):
             self.assertFalse(check.inspect_provider(p, date(2026, 12, 8), 7)["stale"])
             self.assertTrue(check.inspect_provider(p, date(2026, 11, 30), 7)["future_date"])
 
+    def test_expected_redirect_is_not_flagged(self):
+        p = {"name": "Example", "url": "https://example.com",
+             "expected_final_url": "https://example.com/home",
+             "status": "alive", "last_verified": "2026-12-26"}
+        with patch.object(check, "ping", return_value=(200, "https://example.com/home")):
+            result = check.inspect_provider(p, date(2026, 12, 26), 7)
+            self.assertTrue(result["redirected"])
+            self.assertFalse(result["unexpected_redirect"])
+            self.assertFalse(result["needs_review"])
+        with patch.object(check, "ping", return_value=(200, "https://example.com/elsewhere")):
+            self.assertTrue(check.inspect_provider(p, date(2026, 12, 26), 7)["needs_review"])
+
     def test_json_output_and_registry_unchanged(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "providers.json"
