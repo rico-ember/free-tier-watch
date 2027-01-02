@@ -22,12 +22,12 @@ Rules:
 ## Providers
 
 Source of truth: [`providers.json`](providers.json). Snapshot
-2026-12-26:
+2027-01-02:
 
 | Provider | Free offering | Card? | Verified |
 | --- | --- | --- | --- |
-| [Google AI Studio](https://aistudio.google.com) | Gemini API free tier, rate-limited | No | 2026-12-26 |
-| [Groq](https://console.groq.com) | Free tier, per-model rate limits | No | 2026-12-26 |
+| [Google AI Studio](https://aistudio.google.com) | Gemini API free tier, rate-limited | No | 2027-01-02 |
+| [Groq](https://console.groq.com) | Free tier, per-model rate limits | No | 2027-01-02 |
 | [OpenRouter](https://openrouter.ai) | Rotating `:free` models, one API | No | 2026-12-26 |
 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | Daily free neuron allowance | No | 2026-12-26 |
 | [GitHub Models](https://docs.github.com/en/github-models) | Free prototyping, GitHub account | No | 2026-12-26 |

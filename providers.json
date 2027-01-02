@@ -18,7 +18,7 @@
     {
       "card_required": false,
       "free_offering": "Free tier API access to Gemini models with rate limits",
-      "last_verified": "2026-12-26",
+      "last_verified": "2027-01-02",
       "name": "Google AI Studio (Gemini API)",
       "notes": "Permanent fallback. Rate limits change often; check the pricing page before building on a number.",
       "status": "alive",
@@ -28,7 +28,7 @@
     {
       "card_required": false,
       "free_offering": "Free tier with per-model rate limits, very fast inference",
-      "last_verified": "2026-12-26",
+      "last_verified": "2027-01-02",
       "name": "Groq",
       "notes": "Permanent fallback. Model catalogue rotates.",
       "status": "alive",
@@ -92,5 +92,5 @@
       "expected_final_url": "https://huggingface.co/docs/inference-providers/index"
     }
   ],
-  "updated": "2026-12-26"
+  "updated": "2027-01-02"
 }
